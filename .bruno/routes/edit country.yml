@@ -1,0 +1,21 @@
+info:
+  name: edit country
+  type: http
+  seq: 6
+
+http:
+  method: PATCH
+  url: http://localhost/api/country/BY
+  body:
+    type: json
+    data: |-
+      {
+        "shortName": "belarussia"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

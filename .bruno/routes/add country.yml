@@ -1,0 +1,27 @@
+info:
+  name: add country
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: http://localhost/api/country
+  body:
+    type: json
+    data: |-
+      {
+        "shortName": "belarus",
+        "fullName": "republic of belarus",
+        "isoAlpha2": "BY",
+        "isoAlpha3": "BLR",
+        "isoNumeric": "112",
+        "population": 9100000,
+        "square": 80150
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
